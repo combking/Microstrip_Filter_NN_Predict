@@ -1,0 +1,27 @@
+.idea/
+__pycache__/
+*.pyc
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Environment
+venv/
+env/
+
+# Dataset
+*.mat
+*.csv
+*.xlsx
+
+# Model weights
+*.pth
+*.pt
+*.h5
+
+# Results
+runs/
+logs/
